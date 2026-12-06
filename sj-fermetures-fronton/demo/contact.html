@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Contact et demande de prix · SJ Fermetures, Fronton</title>
+<meta name="description" content="Demande de prix pour vos volets roulants sur mesure : SJ Fermetures vous recontacte. 05 62 22 65 76 · sjf@sjfermetures.fr · 175 chemin de Cransac, 31620 Fronton.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+<p class="demo">Maquette de démonstration · proposition de nouvelle version du site de SJ Fermetures. Textes repris du site actuel, photos et détails à valider avec vous.</p>
+<main>
+<section class="phero grid-bg"><div class="wrap"><p class="crumb"><a href="index.html">Accueil</a> / Contact</p><span class="kick">Demande de prix</span><h1>Votre chantier, nos volets</h1><p>Quatre étapes pour une demande complète. Le service client vous recontacte pendant ses horaires d’ouverture.</p></div></section>
+<section class="sec" id="form" style="padding-top:2.4rem"><div class="wrap c-grid">
+  <div id="qflow" class="rv">
+    <ol class="qsteps"><li>Produit</li><li>Chantier</li><li>Société</li><li>Récap</li></ol>
+    <div class="qprog"><i></i></div>
+    <div class="qbody"><form novalidate>
+      <p class="prefill" hidden></p>
+      <section class="qstep" data-err="Choisissez un produit.">
+        <h3>Quel produit&nbsp;?</h3>
+        <fieldset class="field" data-req="produit" data-label="Produit"><legend class="sr">Produit</legend><div class="opts"><label><input type="radio" name="produit" value="Volet rénovation">Volet rénovation</label><label><input type="radio" name="produit" value="Volet traditionnel">Volet traditionnel</label><label><input type="radio" name="produit" value="Volet bloc-baie">Volet bloc-baie</label><label><input type="radio" name="produit" value="Volet CRX">Volet CRX</label><label><input type="radio" name="produit" value="Porte de garage enroulable">Porte de garage enroulable</label><label><input type="radio" name="produit" value="Moustiquaire">Moustiquaire</label><label><input type="radio" name="produit" value="Lames et tabliers">Lames et tabliers</label><label><input type="radio" name="produit" value="Ouverture de compte pro">Ouverture de compte pro</label><label><input type="radio" name="produit" value="Autre">Autre</label></div></fieldset>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><span></span><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep">
+        <h3>Votre chantier</h3>
+        <div class="row2">
+          <label class="field" data-label="Manœuvre"><span>Manœuvre</span><select name="manoeuvre"><option value="">Choisir…</option><option>Électrique radio</option><option>Électrique filaire</option><option>Manuelle</option><option>Sans objet</option><option>À définir</option></select></label>
+          <label class="field" data-label="Quantité"><span>Quantité</span><input name="quantite" placeholder="Ex. 12 volets"></label>
+        </div>
+        <label class="field" data-label="Cotes et détails"><span>Cotes, coloris, coffre, lame…</span><textarea name="details" placeholder="L × H, coloris RAL, type de coffre, pas de lame, délai souhaité…"></textarea></label>
+        <p style="font-size:.92rem;color:var(--muted);margin:0">Bon de commande rempli ou plan : pièce jointe · <span class="todo">à activer sur le site en ligne</span></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-contact data-err="Indiquez votre nom, votre société et un téléphone ou un e-mail valide.">
+        <h3>Votre société</h3>
+        <div class="row2">
+          <label class="field" data-req="nom" data-label="Nom"><span>Nom et prénom</span><input name="nom" autocomplete="name"></label>
+          <label class="field" data-req="societe" data-label="Société"><span>Société</span><input name="societe" autocomplete="organization"></label>
+        </div>
+        <div class="row2">
+          <label class="field" data-label="Téléphone"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel"></label>
+          <label class="field" data-label="E-mail"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label class="field" data-label="SIRET"><span>N° SIRET (nouveaux clients)</span><input name="siret" inputmode="numeric"></label>
+        <p class="privacy">Vos coordonnées servent uniquement à traiter votre demande.</p>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Vérifier</button></div>
+      </section>
+      <section class="qstep" data-recap>
+        <h3>Récapitulatif</h3><dl class="recap"></dl>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Modifier</button><button class="btn btn-main" type="submit">Envoyer ma demande</button></div>
+      </section>
+    </form></div>
+  </div>
+  <aside class="rv" style="align-self:start">
+    <div class="c-card"><ul class="c-list">
+  <li data-ico="tel"><span><a data-tel href="#">05 62 22 65 76</a><small>Service client · fax 05 62 22 65 77</small></span></li>
+  <li data-ico="doc"><a href="mailto:sjf@sjfermetures.fr">sjf@sjfermetures.fr</a></li>
+  <li data-ico="pin"><span>175 chemin de Cransac<br>31620 Fronton</span></li>
+</ul><p style="margin:1rem 0 0"><a class="btn btn-line" data-map href="#">Itinéraire</a></p>
+    <h3 style="margin-top:1.4rem;font-size:1.2rem">Horaires</h3><table data-hours-table></table>
+    <p style="font-size:.88rem;color:var(--muted);margin:1rem 0 0">SARL SJ Fermetures · SIREN 493 735 690 · APE 2223Z</p></div>
+  </aside>
+</div></section>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

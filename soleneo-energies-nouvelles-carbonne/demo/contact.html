@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Contact · ENSEM, Soleneo Carbonne et RSG Drigo Lézat</title>
+<meta name="description" content="Contactez ENSEM : installation (Soleneo, Carbonne, 05 61 97 62 12) ou ramonage et maintenance (RSG Drigo, Lézat-sur-Lèze, 05 61 69 21 14).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+<p class="demo">Maquette de démonstration · proposition de nouvelle version du site de ENSEM Énergies & Confort. Textes repris du site actuel, photos et détails à valider avec vous.</p>
+<main>
+<section class="phero" style="--c:var(--accent)"><div class="wrap"><p class="crumb"><a href="index.html">Accueil</a> / Contact</p><span class="kick">Votre demande</span><h1>Un conseil, une question, un projet&nbsp;?</h1><p>Quatre étapes. Votre demande arrive directement à la bonne agence.</p></div></section>
+<section class="sec" id="form" style="padding-top:2.4rem"><div class="wrap c-grid">
+  <div id="qflow" class="rv">
+    <ol class="qsteps"><li>Besoin</li><li>Détails</li><li>Coordonnées</li><li>Récap</li></ol>
+    <div class="qprog"><i></i></div>
+    <div class="qbody"><form novalidate>
+      <p class="prefill" hidden></p>
+      <section class="qstep" data-err="Choisissez votre besoin et l’équipement.">
+        <h3>Votre besoin</h3>
+        <fieldset class="field" data-req="besoin" data-label="Besoin"><legend class="sr">Besoin</legend><div class="opts">
+          <label><input type="radio" name="besoin" value="Installer">Installer (Soleneo, Carbonne)</label>
+          <label><input type="radio" name="besoin" value="Entretenir">Ramonage, entretien (RSG Drigo, Lézat)</label>
+        </div></fieldset>
+        <fieldset class="field" data-req="equipement" data-label="Équipement"><legend>Équipement</legend><div class="opts"><label><input type="radio" name="equipement" value="Poêle ou insert à bois">Poêle ou insert à bois</label><label><input type="radio" name="equipement" value="Poêle ou chaudière à granulés">Poêle ou chaudière à granulés</label><label><input type="radio" name="equipement" value="Cheminée">Cheminée</label><label><input type="radio" name="equipement" value="Photovoltaïque">Photovoltaïque</label><label><input type="radio" name="equipement" value="Climatisation + photovoltaïque">Climatisation + photovoltaïque</label><label><input type="radio" name="equipement" value="Pompe à chaleur">Pompe à chaleur</label><label><input type="radio" name="equipement" value="Ventilation / puits de lumière">Ventilation / puits de lumière</label><label><input type="radio" name="equipement" value="Autre">Autre</label></div></fieldset>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><span></span><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep">
+        <h3>Quelques détails</h3>
+        <div class="row2">
+          <label class="field" data-label="Délai"><span>Pour quand&nbsp;?</span><select name="delai"><option value="">Choisir…</option><option>Dès que possible</option><option>Avant l’hiver</option><option>Je me renseigne</option></select></label>
+          <label class="field" data-label="Disponibilités"><span>Vos disponibilités (ramonage)</span><select name="dispo"><option value="">Choisir…</option><option>En semaine, le matin</option><option>En semaine, l’après-midi</option><option>Peu importe</option></select></label>
+        </div>
+        <label class="field" data-label="Message"><span>Votre message (facultatif)</span><textarea name="details" placeholder="Surface du logement, appareil actuel, marque…"></textarea></label>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-contact data-err="Indiquez votre nom, votre ville et un téléphone ou un e-mail valide.">
+        <h3>Vos coordonnées</h3>
+        <label class="field" data-req="nom" data-label="Nom"><span>Nom</span><input name="nom" autocomplete="name"></label>
+        <div class="row2">
+          <label class="field" data-label="Téléphone"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel"></label>
+          <label class="field" data-label="E-mail"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label class="field" data-req="ville" data-label="Ville"><span>Ville</span><input name="ville" autocomplete="address-level2"></label>
+        <p class="privacy">Vos coordonnées servent uniquement à traiter votre demande.</p>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Vérifier</button></div>
+      </section>
+      <section class="qstep" data-recap>
+        <h3>Récapitulatif</h3><dl class="recap"></dl>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Modifier</button><button class="btn btn-main" type="submit">Envoyer ma demande</button></div>
+      </section>
+    </form></div>
+  </div>
+  <aside class="rv" style="align-self:start"><div class="c-card"><ul class="c-list">
+    <li data-ico="tel"><span><a data-tel href="#">05 61 97 62 12</a><small>Soleneo, Carbonne : installation</small></span></li>
+    <li data-ico="tel"><span><a href="tel:+33561692114">05 61 69 21 14</a><small>RSG Drigo, Lézat-sur-Lèze : ramonage, maintenance</small></span></li>
+    <li data-ico="doc"><a href="mailto:contact@soleneo.fr">contact@soleneo.fr</a></li>
+    <li data-ico="pin"><span>72 chemin de l’Industrie, 31390 Carbonne<br>100 route de la Barthète, 09210 Lézat-sur-Lèze</span></li>
+  </ul><p style="margin:1rem 0 0;color:var(--muted)">Horaires <span class="todo">à compléter</span></p></div></aside>
+</div></section>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

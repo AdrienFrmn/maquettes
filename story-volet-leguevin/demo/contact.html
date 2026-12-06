@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Contact et demande d’intervention · Story Volet, Léguevin</title>
+<meta name="description" content="Décrivez la panne de votre volet roulant : Story Volet vous rappelle pour fixer l’intervention. 07 78 54 52 93, secrétariat 05 61 06 45 95.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+<p class="demo">Maquette de démonstration · proposition de nouvelle version du site de Story Volet. Textes repris du site actuel, photos et détails à valider avec vous.</p>
+<main>
+<section class="phero"><div class="wrap"><p class="crumb"><a href="index.html">Accueil</a> / Contact</p><span class="kick">Intervention</span><h1>Décrivez votre panne, on vous rappelle</h1><p>Quatre étapes. Le secrétariat vous rappelle à ses horaires d’ouverture pour fixer le rendez-vous.</p></div></section>
+<section class="sec" id="form" style="padding-top:2.4rem"><div class="wrap c-grid">
+  <div id="qflow" class="rv">
+    <ol class="qsteps"><li>Panne</li><li>Volet</li><li>Coordonnées</li><li>Récap</li></ol>
+    <div class="qprog"><i></i></div>
+    <div class="qbody"><form novalidate>
+      <p class="prefill" hidden></p>
+      <section class="qstep" data-err="Choisissez ce qui se passe.">
+        <h3>Que se passe-t-il&nbsp;?</h3>
+        <fieldset class="field" data-req="panne" data-label="Panne / projet"><legend class="sr">Panne</legend><div class="opts"><label><input type="radio" name="panne" value="Bloqué">Bloqué</label><label><input type="radio" name="panne" value="Décroché / de travers">De travers, décroché</label><label><input type="radio" name="panne" value="Sangle ou manivelle">Sangle ou manivelle</label><label><input type="radio" name="panne" value="Moteur">Moteur</label><label><input type="radio" name="panne" value="Télécommande">Télécommande</label><label><input type="radio" name="panne" value="Lames abîmées">Lames abîmées</label><label><input type="radio" name="panne" value="Store banne">Store banne</label><label><input type="radio" name="panne" value="Motorisation">Motoriser mes volets</label><label><input type="radio" name="panne" value="Pose de volets">Pose de volets neufs</label><label><input type="radio" name="panne" value="Domotique">Domotique</label></div></fieldset>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><span></span><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep">
+        <h3>Votre volet</h3>
+        <div class="row2">
+          <label class="field" data-label="Type"><span>Type de volet</span><select name="type"><option value="">Choisir…</option><option>Manuel à sangle</option><option>Manuel à manivelle</option><option>Électrique (interrupteur)</option><option>Électrique (télécommande)</option><option>Je ne sais pas</option></select></label>
+          <label class="field" data-label="Nombre"><span>Nombre de volets</span><select name="nombre"><option value="">Choisir…</option><option>1</option><option>2 ou 3</option><option>4 et plus</option></select></label>
+        </div>
+        <label class="field" data-label="Marque"><span>Marque du moteur, si vous la connaissez</span><input name="marque" placeholder="Somfy, Simu, Bubendorff…"></label>
+        <label class="field" data-label="Description"><span>Ce que vous constatez</span><textarea name="details" placeholder="Depuis quand, bruit, position du volet, étage…"></textarea></label>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-contact data-err="Indiquez votre nom, votre commune et un téléphone ou un e-mail valide.">
+        <h3>Vos coordonnées</h3>
+        <label class="field" data-req="nom" data-label="Nom"><span>Nom et prénom</span><input name="nom" autocomplete="name"></label>
+        <div class="row2">
+          <label class="field" data-label="Téléphone"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel"></label>
+          <label class="field" data-label="E-mail"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label class="field" data-req="ville" data-label="Commune"><span>Commune</span><input name="ville" autocomplete="address-level2"></label>
+        <p class="privacy">Vos coordonnées servent uniquement à traiter votre demande.</p>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Vérifier</button></div>
+      </section>
+      <section class="qstep" data-recap>
+        <h3>Récapitulatif</h3><dl class="recap"></dl>
+        <p style="font-size:.92rem;color:var(--muted)">Photo du volet : envoi depuis le téléphone · <span class="todo">à activer sur le site en ligne</span></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Modifier</button><button class="btn btn-main" type="submit">Envoyer ma demande</button></div>
+      </section>
+    </form></div>
+  </div>
+  <aside class="rv" style="align-self:start">
+    <div class="c-card"><ul class="c-list">
+  <li data-ico="tel"><span><a data-tel href="#">07 78 54 52 93</a><small>Portable, interventions</small></span></li>
+  <li data-ico="tel"><span><a href="tel:+33561064595">05 61 06 45 95</a><small>Secrétariat, prise de rendez-vous</small></span></li>
+  <li data-ico="doc"><a href="mailto:contact@storyvolet.com">contact@storyvolet.com</a></li>
+  <li data-ico="pin"><span>18 rue de la Quillane<br>31490 Léguevin</span></li>
+</ul><p style="margin:1rem 0 0"><a class="btn btn-line" data-map href="#">Itinéraire</a></p>
+    <h3 style="margin-top:1.4rem;font-size:1.2rem">Secrétariat téléphonique</h3><table data-hours-table></table></div>
+  </aside>
+</div></section>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Prendre rendez-vous · Leygue Automobiles, Rieux-Volvestre</title>
+<meta name="description" content="Demandez un rendez-vous à l’atelier Leygue Automobiles : entretien, diagnostic, montage GPL ou aménagement de véhicule. Le garage vous rappelle pour confirmer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="rdv">
+<p class="demo">Maquette de démonstration · proposition de nouvelle version du site de Leygue Automobiles. Textes repris du site actuel, photos et détails à valider avec vous.</p>
+<main>
+<section class="phero"><span class="hero-tag" aria-hidden="true">RDV</span><div class="wrap">
+<p class="crumb"><a href="index.html">Accueil</a> / Rendez-vous</p>
+<span class="kicker">Rendez-vous &amp; contact</span><h1>Demandez votre rendez-vous</h1><p>Quatre étapes, deux minutes. Le garage vous rappelle pour confirmer le jour et l’heure.</p>
+</div></section>
+<section class="sec" id="form"><div class="wrap info-grid">
+  <div id="qflow" class="rv">
+    <ol class="qsteps"><li>Prestation</li><li>Véhicule</li><li>Créneau</li><li>Coordonnées</li><li>Récap</li></ol>
+    <div class="qprog"><i></i></div>
+    <div class="qbody"><form novalidate>
+      <p class="prefill" hidden></p>
+      <section class="qstep" data-err="Choisissez une prestation.">
+        <h3>Quelle prestation ?</h3>
+        <fieldset class="field" data-req="prestation" data-label="Prestation"><legend class="sr">Prestation</legend><div class="opts">
+          <label><input type="radio" name="prestation" value="Entretien périodique">Entretien périodique</label>
+          <label><input type="radio" name="prestation" value="Panne / diagnostic">Panne, voyant, diagnostic</label>
+          <label><input type="radio" name="prestation" value="Montage GPL">Montage essence / GPL</label>
+          <label><input type="radio" name="prestation" value="Aménagement de véhicule">Aménagement de véhicule</label>
+          <label><input type="radio" name="prestation" value="Autre réparation">Autre réparation</label>
+        </div></fieldset>
+        <label class="field" data-label="Précisions"><span>Précisions (facultatif)</span><textarea name="details" placeholder="Symptôme, bruit, voyant, besoin d’aménagement…"></textarea></label>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><span></span><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-err="Indiquez au moins la marque et le modèle.">
+        <h3>Votre véhicule</h3>
+        <label class="field" data-req="vehicule" data-label="Véhicule"><span>Marque et modèle</span><input name="vehicule" placeholder="Ex. : Peugeot 208, essence"></label>
+        <div class="row2">
+          <label class="field" data-label="Immatriculation"><span>Immatriculation (facultatif)</span><input name="immat" placeholder="AB-123-CD" autocomplete="off"></label>
+          <label class="field" data-label="Kilométrage"><span>Kilométrage (facultatif)</span><input name="km" inputmode="numeric" placeholder="Ex. : 85 000"></label>
+        </div>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-err="Choisissez quand vous souhaitez venir.">
+        <h3>Quand souhaitez-vous venir ?</h3>
+        <fieldset class="field" data-req="quand" data-label="Quand"><legend class="sr">Quand</legend><div class="opts">
+          <label><input type="radio" name="quand" value="Dès que possible">Dès que possible</label>
+          <label><input type="radio" name="quand" value="Dans la semaine">Dans la semaine</label>
+          <label><input type="radio" name="quand" value="Dans le mois">Dans le mois</label>
+          <label><input type="radio" name="quand" value="Je suis flexible">Je suis flexible</label>
+        </div></fieldset>
+        <fieldset class="field" data-label="Moment préféré"><legend>Moment préféré (facultatif)</legend><div class="opts">
+          <label><input type="radio" name="moment" value="Matin">Le matin</label>
+          <label><input type="radio" name="moment" value="Après-midi">L’après-midi</label>
+        </div></fieldset>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-contact data-err="Indiquez votre nom et un téléphone ou un e-mail valide.">
+        <h3>Vos coordonnées</h3>
+        <label class="field" data-req="nom" data-label="Nom"><span>Nom</span><input name="nom" autocomplete="name"></label>
+        <div class="row2">
+          <label class="field" data-label="Téléphone"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+          <label class="field" data-label="E-mail"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label class="field" data-label="Commune"><span>Commune (facultatif)</span><input name="commune" autocomplete="address-level2"></label>
+        <p class="privacy">Vos coordonnées servent uniquement à vous rappeler pour ce rendez-vous. Politique de confidentialité <span class="todo">à compléter</span></p>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Vérifier</button></div>
+      </section>
+      <section class="qstep" data-recap>
+        <h3>Récapitulatif</h3>
+        <dl class="recap"></dl>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Modifier</button><button class="btn btn-main" type="submit">Envoyer ma demande</button></div>
+      </section>
+    </form></div>
+  </div>
+  <aside class="card rv" style="align-self:start">
+    <h3>Plutôt par téléphone ?</h3>
+    <ul class="contact-list">
+      <li data-ico="tel"><a data-tel href="#">05 61 98 24 81</a></li>
+      <li data-ico="doc"><a href="mailto:leyguepatrick@free.fr">leyguepatrick@free.fr</a></li>
+      <li data-ico="pin"><span>Lieu-dit La Tuilerie<br>31310 Rieux-Volvestre</span></li>
+    </ul>
+    <p style="margin:1.2rem 0 0"><a class="btn btn-brand" data-map href="#">Itinéraire</a></p>
+    <h3 style="margin-top:1.8rem">Horaires</h3>
+    <table data-hours-table></table>
+  </aside>
+</div></section>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

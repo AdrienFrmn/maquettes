@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Demande de devis ou de visite · Propose Menuiseries Gragnague</title>
+<meta name="description" content="Demandez un devis de menuiseries ou un rendez-vous au showroom Propose Menuiseries de Gragnague. Téléphone 07 60 10 66 63.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="devis">
+<p class="demo">Maquette de démonstration · proposition de nouvelle version du site de Propose Menuiseries. Textes repris du site actuel, photos et détails à valider avec vous.</p>
+<main>
+<section class="phero"><div class="wrap"><p class="crumb"><a href="index.html">Accueil</a> / Devis</p><span class="kick">Devis &amp; rendez-vous</span><h1>Parlez-nous de <b>votre projet</b></h1><p>Quatre étapes. Vous pouvez aussi demander simplement une visite du showroom.</p></div></section>
+<section class="sec" id="form" style="padding-top:2.4rem"><div class="wrap c-grid">
+  <div id="qflow" class="rv">
+    <ol class="qsteps"><li>Projet</li><li>Détails</li><li>Coordonnées</li><li>Récap</li></ol>
+    <div class="qprog"><i></i></div>
+    <div class="qbody"><form novalidate>
+      <p class="prefill" hidden></p>
+      <section class="qstep" data-err="Choisissez le produit concerné.">
+        <h3>Quel produit&nbsp;?</h3>
+        <fieldset class="field" data-req="produit" data-label="Produit"><legend class="sr">Produit</legend><div class="opts"><label><input type="radio" name="produit" value="Fenêtre">Fenêtre</label><label><input type="radio" name="produit" value="Baie coulissante">Baie coulissante</label><label><input type="radio" name="produit" value="Porte d’entrée">Porte d’entrée</label><label><input type="radio" name="produit" value="Volet">Volet</label><label><input type="radio" name="produit" value="Porte de garage">Porte de garage</label><label><input type="radio" name="produit" value="Portail de clôture">Portail de clôture</label><label><input type="radio" name="produit" value="Store & pergola">Store & pergola</label><label><input type="radio" name="produit" value="Plusieurs produits">Plusieurs produits</label></div></fieldset>
+        <label class="field" data-label="Votre demande"><span>Votre demande</span><select name="demande"><option value="">Choisir…</option><option>Devis</option><option>Visite du showroom</option><option>Devis et visite du showroom</option></select></label>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><span></span><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep">
+        <h3>Quelques détails</h3>
+        <label class="field" data-label="Matériau"><span>Matériau souhaité</span><select name="materiau"><option value="">Choisir…</option><option>PVC</option><option>Aluminium</option><option>Bois</option><option>Mixte bois-alu</option><option value="Conseil">Je ne sais pas, conseillez-moi</option></select></label>
+        <div class="row2">
+          <label class="field" data-label="Quantité"><span>Nombre d’éléments</span><select name="quantite"><option value="">Choisir…</option><option>1</option><option>2 à 5</option><option>Toute la maison</option></select></label>
+          <label class="field" data-label="Chantier"><span>Type de chantier</span><select name="contexte"><option value="">Choisir…</option><option>Rénovation</option><option>Construction neuve</option><option>Extension</option></select></label>
+        </div>
+        <label class="field" data-label="Description"><span>Votre projet en quelques mots</span><textarea name="details" placeholder="Dimensions approximatives, couleur, pièce concernée…"></textarea></label>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-contact data-err="Indiquez votre nom, votre commune et un téléphone ou un e-mail valide.">
+        <h3>Vos coordonnées</h3>
+        <label class="field" data-req="nom" data-label="Nom"><span>Nom et prénom</span><input name="nom" autocomplete="name"></label>
+        <div class="row2">
+          <label class="field" data-label="Téléphone"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel"></label>
+          <label class="field" data-label="E-mail"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label class="field" data-req="ville" data-label="Commune"><span>Commune du chantier</span><input name="ville" autocomplete="address-level2"></label>
+        <label class="field" data-label="Créneau"><span>Visite du showroom : jour préféré</span><select name="jour"><option value="">Choisir…</option><option>Lundi</option><option>Mardi</option><option>Mercredi</option><option>Jeudi</option><option>Vendredi</option></select></label>
+        <p class="privacy">Vos coordonnées servent uniquement à traiter votre demande.</p>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Vérifier</button></div>
+      </section>
+      <section class="qstep" data-recap>
+        <h3>Récapitulatif</h3><dl class="recap"></dl>
+        <p style="font-size:.92rem;color:var(--muted)">Photos de vos fenêtres actuelles : envoi depuis le téléphone · <span class="todo">à activer sur le site en ligne</span></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Modifier</button><button class="btn btn-main" type="submit">Envoyer ma demande</button></div>
+      </section>
+    </form></div>
+  </div>
+  <aside class="rv" style="align-self:start">
+    <div class="c-card"><ul class="c-list">
+  <li data-ico="pin"><span>ZA du Girou, 36 rue du Girou<br>31380 Gragnague</span></li>
+  <li data-ico="tel"><a data-tel href="#">07 60 10 66 63</a></li>
+  <li data-ico="tel"><a href="tel:+33663016663">06 63 01 66 63</a></li>
+  <li data-ico="doc"><span>E-mail <span class="todo">à compléter</span></span></li>
+</ul><p style="margin:1rem 0 0"><a class="btn btn-line" data-map href="#">Itinéraire</a></p></div>
+    <div class="cafe"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 18h26v10a10 10 0 0 1-10 10h-6A10 10 0 0 1 8 28z"/><path d="M34 21h3a5 5 0 0 1 0 10h-3M16 6c-2 3 2 5 0 8M24 6c-2 3 2 5 0 8"/></svg><p><b>Showroom de 140 m² à Gragnague.</b> Sur rendez-vous du lundi au vendredi. Le café est offert.</p></div>
+  </aside>
+</div></section>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

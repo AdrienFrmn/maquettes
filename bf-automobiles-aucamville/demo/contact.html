@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Contact · BF Automobiles, 51 route de Paris, Aucamville</title>
+<meta name="description" content="Contactez BF Automobiles : achat d’un véhicule, vente ou dépôt-vente, rendez-vous atelier. 05 61 34 15 04, 51 route de Paris, Aucamville.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+<p class="demo">Maquette de démonstration · proposition de nouvelle version du site de BF Automobiles. Textes repris du site actuel, photos et détails à valider avec vous.</p>
+<main>
+<section class="phero" style="--c:var(--accent)"><div class="wrap"><p class="crumb"><a href="index.html">Accueil</a> / Contact</p><span class="kick ">Contact</span><h1>Acheter, vendre, réparer&nbsp;: parlons-en</h1><p>Quatre étapes rapides. L’équipe vous rappelle aux horaires d’ouverture.</p></div></section>
+<section class="sec" id="form" style="padding-top:2.4rem"><div class="wrap c-grid">
+  <div id="qflow" class="rv">
+    <ol class="qsteps"><li>Objet</li><li>Véhicule</li><li>Coordonnées</li><li>Récap</li></ol>
+    <div class="qprog"><i></i></div>
+    <div class="qbody"><form novalidate>
+      <p class="prefill" hidden></p>
+      <section class="qstep" data-err="Choisissez l’objet de votre demande.">
+        <h3>Que souhaitez-vous&nbsp;?</h3>
+        <fieldset class="field" data-req="objet" data-label="Objet"><legend class="sr">Objet</legend><div class="opts">
+          <label><input type="radio" name="objet" value="Acheter un véhicule">Acheter un véhicule</label>
+          <label><input type="radio" name="objet" value="Vendre mon véhicule">Vendre mon véhicule</label>
+          <label><input type="radio" name="objet" value="Rendez-vous atelier">Rendez-vous atelier</label>
+          <label><input type="radio" name="objet" value="Autre question">Autre question</label>
+        </div></fieldset>
+        <label class="field" data-label="Véhicule qui vous intéresse"><span>Véhicule qui vous intéresse (achat)</span><input name="vehicule_vise" placeholder="Ex. : Opel Crossland X"></label>
+        <label class="field" data-label="Formule de vente"><span>Formule de vente (vente)</span><select name="formule"><option value="">Choisir…</option><option>Dépôt-vente virtuel</option><option>Dépôt-vente physique</option><option>Rachat direct</option><option>Je ne sais pas encore</option></select></label>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><span></span><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep">
+        <h3>Votre véhicule</h3>
+        <p style="color:var(--muted);margin-top:-.4rem">Pour une vente, une reprise ou l’atelier. Sinon, passez.</p>
+        <label class="field" data-label="Modèle"><span>Marque et modèle</span><input name="modele" placeholder="Ex. : Renault Clio IV"></label>
+        <div class="row2">
+          <label class="field" data-label="Mise en circulation"><span>1ʳᵉ mise en circulation</span><input name="annee" inputmode="numeric" placeholder="Ex. : 2017"></label>
+          <label class="field" data-label="Kilométrage"><span>Kilométrage</span><input name="km" inputmode="numeric" placeholder="Ex. : 90 000"></label>
+        </div>
+        <label class="field" data-label="Message"><span>Votre message</span><textarea name="details" placeholder="État, entretien, ce que vous recherchez, le problème constaté…"></textarea></label>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-contact data-err="Indiquez votre nom et un téléphone ou un e-mail valide.">
+        <h3>Vos coordonnées</h3>
+        <label class="field" data-req="nom" data-label="Nom"><span>Nom et prénom</span><input name="nom" autocomplete="name"></label>
+        <div class="row2">
+          <label class="field" data-label="Téléphone"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel"></label>
+          <label class="field" data-label="E-mail"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label class="field" data-label="Ville"><span>Ville</span><input name="ville" autocomplete="address-level2"></label>
+        <p class="privacy">Vos coordonnées servent uniquement à traiter votre demande.</p>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Vérifier</button></div>
+      </section>
+      <section class="qstep" data-recap>
+        <h3>Récapitulatif</h3><dl class="recap"></dl>
+        <p style="font-size:.92rem;color:var(--muted)">Photos du véhicule : envoi depuis le téléphone · <span class="todo">à activer sur le site en ligne</span></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Modifier</button><button class="btn btn-main" type="submit">Envoyer ma demande</button></div>
+      </section>
+    </form></div>
+  </div>
+  <aside class="rv" style="align-self:start">
+    <div class="c-card"><ul class="c-list">
+  <li data-ico="pin"><span>51 route de Paris<br>31140 Aucamville</span></li>
+  <li data-ico="tel"><a data-tel href="#">05 61 34 15 04</a></li>
+  <li data-ico="doc"><a href="mailto:contact@bf-automobiles.com">contact@bf-automobiles.com</a></li>
+</ul><p style="margin:1rem 0 0"><a class="btn btn-line" data-map href="#">Itinéraire</a></p>
+    <div class="plan"><img src="assets/img/plan-acces.jpg" width="700" height="356" alt="Plan d’accès"></div>
+    <h3 style="margin-top:1.4rem;font-size:1.6rem">Horaires</h3><table data-hours-table></table></div>
+  </aside>
+</div></section>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

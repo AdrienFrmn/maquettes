@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Demande de rendez-vous et devis gratuit · Carrosserie Alleman Fonbeauzard</title>
+<meta name="description" content="Demandez un rendez-vous ou un devis gratuit à la Carrosserie Alleman : choc, rayure, bosse, pare-brise, phares. Téléphone 05 61 70 98 99.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="rdv">
+<p class="demo">Maquette de démonstration · proposition de nouvelle version du site de Carrosserie Alleman. Textes repris du site actuel, photos et détails à valider avec vous.</p>
+<main>
+<section class="phero"><img src="assets/img/entree.jpg" width="1600" height="900" alt=""><div class="wrap"><p class="crumb"><a href="index.html">Accueil</a> / Rendez-vous</p><span class="kick">Rendez-vous</span><h1>Devis gratuit, voiture de prêt</h1><p>Quatre étapes, une minute. La carrosserie vous rappelle pour fixer le rendez-vous.</p></div></section>
+<section class="sec" id="form" style="padding-top:2.4rem"><div class="wrap c-grid">
+  <div id="qflow" class="rv">
+    <ol class="qsteps"><li>Dégât</li><li>Véhicule</li><li>Coordonnées</li><li>Récap</li></ol>
+    <div class="qprog"><i></i></div>
+    <div class="qbody"><form novalidate>
+      <p class="prefill" hidden></p>
+      <section class="qstep" data-err="Choisissez le type de dégât.">
+        <h3>Qu’est-il arrivé&nbsp;?</h3>
+        <fieldset class="field" data-req="degat" data-label="Dégât"><legend class="sr">Dégât</legend><div class="opts"><label><input type="radio" name="degat" value="Choc / accrochage">Choc / accrochage</label><label><input type="radio" name="degat" value="Rayure / peinture">Rayure / peinture</label><label><input type="radio" name="degat" value="Bosse sans peinture">Bosse sans peinture</label><label><input type="radio" name="degat" value="Pare-brise / vitrage">Pare-brise / vitrage</label><label><input type="radio" name="degat" value="Optiques de phares">Optiques de phares</label><label><input type="radio" name="degat" value="Restauration">Restauration</label><label><input type="radio" name="degat" value="Climatisation">Climatisation</label><label><input type="radio" name="degat" value="Autre">Autre</label></div></fieldset>
+        <label class="field" data-label="Description"><span>En quelques mots (facultatif)</span><textarea name="details" placeholder="Pare-chocs arrière enfoncé, rayure sur la portière…"></textarea></label>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><span></span><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-err="Indiquez si vous passez par votre assurance.">
+        <h3>Votre véhicule</h3>
+        <label class="field" data-label="Véhicule"><span>Marque, modèle, année</span><input name="vehicule" placeholder="Ex. : Peugeot 208, 2019"></label>
+        <fieldset class="field" data-req="assurance" data-label="Assurance"><legend>Passez-vous par votre assurance&nbsp;?</legend><div class="opts">
+          <label><input type="radio" name="assurance" value="Oui, via mon assurance">Oui</label>
+          <label><input type="radio" name="assurance" value="Non, à mes frais">Non, à mes frais</label>
+          <label><input type="radio" name="assurance" value="Je ne sais pas encore">Je ne sais pas encore</label>
+        </div></fieldset>
+        <label class="field" data-label="Prêt de véhicule"><span>Voiture de prêt</span><select name="pret"><option value="">Choisir…</option><option>Oui, j’en ai besoin</option><option>Non merci</option></select></label>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-contact data-err="Indiquez votre nom et un téléphone ou un e-mail valide.">
+        <h3>Vos coordonnées</h3>
+        <label class="field" data-req="nom" data-label="Nom"><span>Nom et prénom</span><input name="nom" autocomplete="name"></label>
+        <div class="row2">
+          <label class="field" data-label="Téléphone"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel"></label>
+          <label class="field" data-label="E-mail"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label class="field" data-label="Disponibilités"><span>Quand pouvez-vous déposer la voiture&nbsp;?</span><select name="dispo"><option value="">Choisir…</option><option>Dès que possible</option><option>Cette semaine</option><option>La semaine prochaine</option><option>Samedi (sur rendez-vous)</option></select></label>
+        <p class="privacy">Vos coordonnées servent uniquement à traiter votre demande.</p>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Vérifier</button></div>
+      </section>
+      <section class="qstep" data-recap>
+        <h3>Récapitulatif</h3><dl class="recap"></dl>
+        <p style="font-size:.92rem;color:var(--muted)">Photos du dégât : envoi depuis le téléphone · <span class="todo">à activer sur le site en ligne</span></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Modifier</button><button class="btn btn-main" type="submit">Envoyer ma demande</button></div>
+      </section>
+    </form></div>
+  </div>
+  <aside class="rv" style="align-self:start">
+    <div class="c-card"><ul class="c-list">
+    <li data-ico="pin"><span>11 rue Georges Brassens, ZA des 4 Saisons<br>31140 Fonbeauzard<br><small>Entrée rue Jean Mermoz, à proximité du Super U</small></span></li>
+    <li data-ico="tel"><a data-tel href="#">05 61 70 98 99</a></li>
+  </ul><p style="margin:1rem 0 0"><a class="btn btn-line" data-map href="#">Itinéraire</a></p>
+    <h3 style="margin-top:1.4rem;font-size:1.6rem">Horaires</h3><table data-hours-table></table></div>
+  </aside>
+</div></section>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

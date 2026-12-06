@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Demande d’intervention · Savert, Muret</title>
+<meta name="description" content="Demandez une intervention Savert : dépannage, entretien, mise en service ou SAV. Demande urgente express. Téléphone 05 40 80 43 00.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+<p class="demo">Maquette de démonstration · proposition de nouvelle version du site de Savert Énergie. Textes repris du site actuel, photos et détails à valider avec vous.</p>
+<main>
+<section class="phero"><div class="wrap"><p class="crumb"><a href="index.html">Accueil</a> / Demande d’intervention</p><span class="tag">Intervention</span><h1>Décrivez votre besoin, on vous rappelle</h1><p>Quatre étapes. Pour une urgence, utilisez la demande express à côté.</p></div></section>
+<section class="sec" id="form" style="padding-top:1rem"><div class="wrap c-grid">
+  <div id="qflow" class="rv">
+    <ol class="qsteps"><li>Équipement</li><li>Besoin</li><li>Coordonnées</li><li>Récap</li></ol>
+    <div class="qprog"><i></i></div>
+    <div class="qbody"><form novalidate>
+      <p class="prefill" hidden></p>
+      <section class="qstep" data-err="Choisissez l’équipement concerné.">
+        <h3>Quel équipement&nbsp;?</h3>
+        <fieldset class="field" data-req="equipement" data-label="Équipement"><legend class="sr">Équipement</legend><div class="opts">
+          <label><input type="radio" name="equipement" value="Climatisation">Climatisation</label>
+          <label><input type="radio" name="equipement" value="Pompe à chaleur">Pompe à chaleur</label>
+          <label><input type="radio" name="equipement" value="Eau chaude sanitaire">Eau chaude sanitaire</label>
+          <label><input type="radio" name="equipement" value="Ventilation">Ventilation (VMC)</label>
+          <label><input type="radio" name="equipement" value="Chaudière">Chaudière gaz / fioul</label>
+          <label><input type="radio" name="equipement" value="Solaire">Panneaux solaires</label>
+        </div></fieldset>
+        <label class="field" data-label="Marque / modèle"><span>Marque et modèle (si vous les connaissez)</span><input name="marque" placeholder="Ex. : Daikin, Atlantic…"></label>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><span></span><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-err="Choisissez le type de prestation.">
+        <h3>Quel besoin&nbsp;?</h3>
+        <fieldset class="field" data-req="prestation" data-label="Prestation"><legend class="sr">Prestation</legend><div class="opts">
+          <label><input type="radio" name="prestation" value="Dépannage">Dépannage</label>
+          <label><input type="radio" name="prestation" value="Maintenance & entretien">Maintenance &amp; entretien</label>
+          <label><input type="radio" name="prestation" value="Mise en service">Mise en service</label>
+          <label><input type="radio" name="prestation" value="SAV">SAV</label>
+          <label><input type="radio" name="prestation" value="Station technique">Station technique</label>
+          <label><input type="radio" name="prestation" value="Autre">Autre</label>
+        </div></fieldset>
+        <label class="field" data-label="Urgence"><span>Urgence</span><select name="urgence"><option value="">Choisir…</option><option>Urgent</option><option>Cette semaine</option><option>Pas pressé</option></select></label>
+        <label class="field" data-label="Description"><span>Décrivez le problème</span><textarea name="details" placeholder="Code erreur affiché, bruit, depuis quand…"></textarea></label>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Continuer</button></div>
+      </section>
+      <section class="qstep" data-contact data-err="Indiquez votre nom, votre ville et un téléphone ou un e-mail valide.">
+        <h3>Vos coordonnées</h3>
+        <label class="field" data-req="nom" data-label="Nom"><span>Nom et prénom</span><input name="nom" autocomplete="name"></label>
+        <div class="row2">
+          <label class="field" data-label="Téléphone"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel"></label>
+          <label class="field" data-label="E-mail"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label class="field" data-req="ville" data-label="Ville"><span>Ville de l’intervention</span><input name="ville" autocomplete="address-level2"></label>
+        <p class="privacy">Vos coordonnées servent uniquement à traiter votre demande.</p>
+        <p class="err" role="alert"></p>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Retour</button><button class="btn btn-main q-next" type="button">Vérifier</button></div>
+      </section>
+      <section class="qstep" data-recap>
+        <h3>Récapitulatif</h3><dl class="recap"></dl>
+        <div class="qnav"><button class="btn btn-line q-back" type="button">Modifier</button><button class="btn btn-main" type="submit">Envoyer ma demande</button></div>
+      </section>
+    </form></div>
+  </div>
+  <aside class="rv" style="align-self:start">
+    <div class="c-card"><ul class="c-list">
+      <li data-ico="tel"><a data-tel href="#">05 40 80 43 00</a></li>
+      <li data-ico="doc"><a href="mailto:contact@vertener.fr">contact@vertener.fr</a></li>
+      <li data-ico="pin"><span>15 impasse Romain Rolland<br>31600 Muret</span></li>
+    </ul><p style="margin:1rem 0 0"><a class="btn btn-line" data-map href="#">Itinéraire</a></p>
+    <h3 style="margin-top:1.4rem;font-size:1.2rem">Horaires</h3><table data-hours-table></table></div>
+    <form class="express" id="express" onsubmit="event.preventDefault();this.querySelector('.done-x').style.display='block';this.querySelector('.done-x').focus();">
+      <h3>Demande urgente</h3><p>Nom, téléphone, ville : on vous rappelle en priorité.</p>
+      <label class="field"><span>Nom</span><input required autocomplete="name"></label>
+      <label class="field"><span>Téléphone</span><input required type="tel" autocomplete="tel"></label>
+      <label class="field"><span>Ville</span><input required autocomplete="address-level2"></label>
+      <button class="btn btn-main" type="submit">Être rappelé</button>
+      <p class="done-x" tabindex="-1" style="margin:.8rem 0 0">Démonstration : rien n’a été envoyé.</p>
+    </form>
+  </aside>
+</div></section>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
