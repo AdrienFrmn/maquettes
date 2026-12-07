@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Simulation 3D de votre futur jardin · APV Paysages</title>
+<meta name="description" content="Avant les travaux, APV Paysages vous montre votre futur jardin en simulation 3D : massifs, gazon, bassin, escaliers. Paysagiste à Seyre, Lauragais et Toulouse.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@600;700;800&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="simulation">
+<p class="demo">Maquette de démonstration · proposition de nouvelle version du site de APV Paysages. Textes repris du site actuel, photos et détails à valider avec vous.</p>
+<main>
+<section class="phero"><div class="wrap"><p class="crumb"><a href="index.html">Accueil</a> / Simulation 3D</p><span class="kick">Imaginer l’espace</span><h1>Votre futur jardin, <em>avant le premier coup de pelle</em></h1><p>Comprendre l’environnement, imaginer l’espace, conseiller : la simulation vous montre le projet avant de vous engager.</p></div></section>
+<section class="sec"><div class="wrap">
+  <div class="sims"><div class="rv"><div class="calque" id="cq0"><img src="assets/img/sim-parking-avant.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Abords d’un parking · aujourd’hui"><img class="sim" src="assets/img/sim-parking-apres.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Abords d’un parking · simulation"><span class="tag">Aujourd’hui</span></div>
+<div class="calque-ui" data-for="cq0"><button type="button" data-v="0" aria-pressed="true">Aujourd’hui</button><button type="button" data-v="1" aria-pressed="false">Simulation 3D</button></div>
+<h3>Abords d’un parking</h3><p>Un massif repensé en bordure de stationnement, avec un arbre en point de mire.</p></div><div class="rv"><div class="calque" id="cq1"><img src="assets/img/sim-terrain-avant.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Un terrain nu · aujourd’hui"><img class="sim" src="assets/img/sim-terrain-apres.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Un terrain nu · simulation"><span class="tag">Aujourd’hui</span></div>
+<div class="calque-ui" data-for="cq1"><button type="button" data-v="0" aria-pressed="true">Aujourd’hui</button><button type="button" data-v="1" aria-pressed="false">Simulation 3D</button></div>
+<h3>Un terrain nu</h3><p>Un terrain en chantier : le gazon, la plage du bassin et les plantations, imaginés avant les travaux.</p></div><div class="rv"><div class="calque" id="cq2"><img src="assets/img/sim-cour-avant.jpg" width="800" height="531" loading="lazy" decoding="async" alt="Un jardin de ville · aujourd’hui"><img class="sim" src="assets/img/sim-cour-apres.jpg" width="800" height="531" loading="lazy" decoding="async" alt="Un jardin de ville · simulation"><span class="tag">Aujourd’hui</span></div>
+<div class="calque-ui" data-for="cq2"><button type="button" data-v="0" aria-pressed="true">Aujourd’hui</button><button type="button" data-v="1" aria-pressed="false">Simulation 3D</button></div>
+<h3>Un jardin de ville</h3><p>Allée, gazon, galets noirs et jets d’eau à la place d’une pelouse fatiguée.</p></div><div class="rv"><div class="calque" id="cq3"><img src="assets/img/sim-escalier-avant.jpg" width="800" height="533" loading="lazy" decoding="async" alt="Un talus · aujourd’hui"><img class="sim" src="assets/img/sim-escalier-apres.jpg" width="800" height="530" loading="lazy" decoding="async" alt="Un talus · simulation"><span class="tag">Aujourd’hui</span></div>
+<div class="calque-ui" data-for="cq3"><button type="button" data-v="0" aria-pressed="true">Aujourd’hui</button><button type="button" data-v="1" aria-pressed="false">Simulation 3D</button></div>
+<h3>Un talus</h3><p>Le talus repensé : escalier en pierre, gazon et massifs fleuris.</p></div></div>
+  <p class="foot-n">Simulations publiées sur le site actuel d’APV Paysages · description des projets <span class="todo">à confirmer</span></p>
+</div></section>
+<section class="sec dark"><div class="wrap split">
+  <div class="rv"><span class="kick">Et ensuite</span><h2 style="font-size:clamp(1.9rem,4.4vw,2.8rem);margin:.8rem 0">De la simulation <em>au chantier</em></h2><p style="color:var(--on-dark-soft);font-size:1.08rem">Une fois le projet validé, la même équipe le réalise : terrassement, plantations, gazon, terrasse. Le gérant est présent sur le chantier.</p></div>
+  <div class="rv"><a class="btn btn-main" href="#" data-tool="projet=Simulation 3D">Je veux ma simulation</a></div>
+</div></section>
+<script>(function(){document.querySelectorAll('.calque-ui').forEach(function(u){var c=document.getElementById(u.dataset.for),tag=c.querySelector('.tag');u.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.v==='1';c.classList.toggle('on',on);tag.textContent=on?'Simulation 3D':'Aujourd’hui';u.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});});});});
+var f=document.querySelector('.calque');if(f&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){setTimeout(function(){var b=document.querySelector('.calque-ui [data-v="1"]');b&&b.click();},700);io.disconnect();}},{threshold:.6});io.observe(f);}})();</script>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
